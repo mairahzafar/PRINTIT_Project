@@ -82,7 +82,7 @@ FlutterFire CLI: For connecting the Flutter app to the Firebase project.
 
 Clone the repository:
 
-git clone [your-repo-link]
+git clone https://github.com/mairahzafar/PRINTIT_Project
 cd PrintIT
 
 
