@@ -1,0 +1,44 @@
+name: printit
+description: A digital printing order app.
+
+# Prevent accidental publishing to pub.dev
+publish_to: 'none' 
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Firebase Core
+  firebase_core: ^2.24.2
+  firebase_auth: ^4.15.5          # ADDED: Missing dependency
+  cloud_firestore: ^4.13.6
+  firebase_storage: ^11.5.6
+
+  # Payment Integration
+  flutter_stripe: ^11.1.0         # Updated to latest version
+  http: ^1.2.0                    # Required for backend API calls
+
+
+  # Utility packages
+  uuid: ^4.3.3                    # CORRECTED: Changed 'uuuid' to 'uuid'
+  intl: ^0.19.0
+  provider: ^6.1.1                # Added common state management
+
+  
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  # The following line is crucial for Material 3 design and was misplaced.
+  uses-material-design: true
+
+  # Asset listing was incorrectly formatted/indented.
+  assets:
+    - assets/images/

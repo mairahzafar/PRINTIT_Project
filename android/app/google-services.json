@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "985371117353",
+    "project_id": "printit-5176c",
+    "storage_bucket": "printit-5176c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:985371117353:android:a92bab638c524e6351d938",
+        "android_client_info": {
+          "package_name": "com.example.printit"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAACV8i56B47_53dO5qC_01nfklAX7j45k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
